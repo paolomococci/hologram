@@ -8,3 +8,11 @@ cargo --help
 rustc --help
 rustup --help
 ```
+
+## Rust update
+
+```shell
+rustc --version
+rustup update
+rustc --version
+```
