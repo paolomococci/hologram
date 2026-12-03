@@ -60,4 +60,8 @@ hostnamectl
 
 19. How to install and configure the Go programming language on a Linux system.
 
-20. How to install and configure the Ollama server on Linux to run and access large language models locally.
+20. How to install and configure the Rust programming language on a Linux system.
+
+21. How to install and configure the Julia programming language on a Linux system.
+
+22. How to install and configure the Ollama server on Linux to run and access large language models locally.
